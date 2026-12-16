@@ -3,7 +3,7 @@
 ?INCLUDE 'chunk_008000'
 ?INCLUDE 'unk21_0BB58F'
 
-!cheat_flags             0BFE
+!cheat_flags             07F0
 !cheat_bit_vanish        0001
 !cheat_bit_autorun       0002
 !cheat_bit_wtw             04
@@ -13,7 +13,7 @@
 ; Menu runs one frame per main-loop tick (after code_048000).
 ; $0594=$02 = debug menu active (distinct from stock pause $0594=$01).
 
-code_008199 {
+code_008199! {
     LDA $0594
     BMI debug_pause_skip
     BNE debug_pause_tick
@@ -42,7 +42,7 @@ code_008199 {
 -------------------------------------
 ;Allow start button to be pressed on overworld
 
-unk21_0BB5A9 [
+unk21_0BB5A9! [
   unk21 < [
     unk25 <  >   ;00
     unk26 <  >   ;01
@@ -65,13 +65,13 @@ unk21_0BB5A9 [
 ; Skip COP actor dispatch while debug menu is open ($0594=$02).
 ; Stock pause blocks inside code_008199; our tick-based menu must freeze actors here.
 
-code_0081FC {
+code_0081FC! {
     LDA $0594
     CMP #$02
     BEQ debug_0081fc_done
     JSL $@code_0480CB
 
-  code_008200:
+  code_008200!:
     LDX $CB
     CPX $C9
     BEQ debug_0081fc_done
@@ -97,7 +97,7 @@ code_0081FC {
 ---------------------------------------
 ;Hook for vanish cheat
 
-  loc_00F565:
+  loc_00F565!:
 
     LDA $cheat_flags
     BIT #$cheat_bit_vanish
@@ -114,7 +114,7 @@ code_0081FC {
 ---------------------------------------
 ;Hook for auto-run cheat
 
-code_00C84E {
+code_00C84E! {
     TYX 
     LDA $30
     CMP #$000F
@@ -144,7 +144,7 @@ code_00C84E {
     STA $0004
 }
 
-code_00C8CD {
+code_00C8CD! {
     TYX 
     LDA $30
     CMP #$000F
@@ -177,7 +177,7 @@ code_00C8CD {
 ---------------------------------------
 ;Hook for wtw cheat
 
-code_00DDF4 {
+code_00DDF4! {
     PHX 
     LDA $7F0012, X
     CLC 
@@ -219,7 +219,7 @@ code_00DDF4 {
     RTS 
 }
 
-code_00DEB5 {
+code_00DEB5! {
     PHX 
     LDA $7F0012, X
     CLC 
@@ -262,7 +262,7 @@ code_00DEB5 {
 }
 
 
-code_00DF84 {
+code_00DF84! {
     PHX 
     LDA $7F0012, X
     CLC 
@@ -304,7 +304,7 @@ code_00DF84 {
     RTS 
 }
 
-code_00E045 {
+code_00E045! {
     PHX 
     LDA $7F0012, X
     CLC 

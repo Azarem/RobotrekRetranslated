@@ -28,4 +28,4 @@ box_bottom_4 `[POS:2,11][BOX:E,4,0]`
 box_bottom_5 `[POS:2,F][BOX:E,5,0]`
 
 
-string_08D8EB `[PAL:2]Dr. Pepper:[N][PAL:0]`
+string_08D8EB! `[PAL:2]Dr. Pepper:[N][PAL:0]`
