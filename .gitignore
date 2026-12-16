@@ -5,3 +5,6 @@ extracted
 rebuilt
 .env
 package-lock.json
+
+# Generated static ROM package (regenerated at build time)
+site/public/data/

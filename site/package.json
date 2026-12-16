@@ -1,0 +1,34 @@
+{
+  "name": "RobotrekRetranslation Site",
+  "version": "1.0.0",
+  "description": "Copyright 2024-2026 by GaiaLabs  \r https://github.com/Azarem/RobotrekRetranslated  \r https://github.com/Azarem/GaiaLabs",
+  "homepage": "https://robotrek.ing/",
+  "bugs": {
+    "url": "https://github.com/Azarem/RobotrekRetranslated/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Azarem/RobotrekRetranslated.git"
+  },
+  "license": "MIT",
+  "author": "GaiaLabs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "type-check": "tsc --noEmit",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "8.4.2",
+    "@gaialabs/core": "1.0.9",
+    "@vitejs/plugin-react": "6.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3"
+  }
+}

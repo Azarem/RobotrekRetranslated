@@ -1,6 +1,9 @@
 ## Interested in this project?
 Join the Discord to ask questions and get the latest updates: [https://discord.gg/TbeN7YA2F7]
 
+## Web patcher
+The ROM generator site lives in `./site` and is published at [https://robotrek.ing](https://robotrek.ing). It builds the patched ROM in your browser from your own Robotrek (USA) ROM. See [site/README.md](site/README.md) for development and deployment details. Add optional modules by listing them in `modules/manifest.json`.
+
 ## Instructions
 1. Make sure Node.js is installed on your local machine. For instructions go here [https://nodejs.org/en/download]
 2. Edit the `.env.local` file and change `ROM_PATH` to the location of the Robotrek (USA) ROM on your local hard drive.

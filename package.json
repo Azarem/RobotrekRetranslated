@@ -1,30 +1,28 @@
 {
-    "name": "Robotrek Retranslation",
-    "version": "0.1.0",
-    "description": "Robotrek Retranslation",
-    "type": "module",
-    "main": "index.js",
-    "scripts": {
-      "build": "tsc",
-      "extract": "rm -r -f extracted && node --env-file=.env.local scripts/index.ts extract",
-      "extract-chapter": "node scripts/extract-chapter.ts",
-      "rebuild": "node --env-file=.env.local scripts/index.ts rebuild",
-      "test": "vitest run"
-    },
-    "keywords": [
-      "translation",
-      "excel",
-      "json"
-    ],
-    "author": "",
-    "license": "MIT",
-    "dependencies": {
-    },
-    "devDependencies": {
-      "typescript": "^6.0.3",
-      "@gaialabs/core": "1.0.9",
-      "@gaialabs/robotrek-baserom": "0.1.9"
-    }
+  "name": "Robotrek Retranslation",
+  "version": "0.1.0",
+  "description": "Robotrek Retranslation",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "extract": "rm -r -f extracted && node --env-file=.env.local scripts/index.ts extract",
+    "extract-chapter": "node scripts/extract-chapter.ts",
+    "rebuild": "node --env-file=.env.local scripts/index.ts rebuild",
+    "generate-package": "node scripts/generate-package.ts",
+    "site:dev": "npm run generate-package && npm --prefix site run dev",
+    "site:build": "npm run generate-package && npm --prefix site run build"
+  },
+  "keywords": [
+    "translation",
+    "excel",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "@gaialabs/core": "1.0.9",
+    "@gaialabs/robotrek-baserom": "0.1.9"
   }
-  
-  
+}

@@ -1,0 +1,15 @@
+{
+    "name": "0.1",
+    "notes": [
+        "Early preview: Chapter 1 (Creating First Robot) retranslated",
+        "Added: Debug Menu (optional)"
+    ],
+    "modules": [
+        { "name": "🛠 Debug", "groups": [
+            { "name": "Debug Menu", "options": [
+                { "name": "Disable", "module": null, "default": true },
+                { "name": "Enable", "module": "debug-menu", "description": "Replaces the Start pause screen with a debug menu: fast travel, cheats, inventory and live map coordinates." }
+            ] }
+        ] }
+    ]
+}
