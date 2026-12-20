@@ -1,0 +1,11 @@
+{
+  "code": "xx-smoke",
+  "name": "Smoke Test",
+  "nativeName": "Smoke Test",
+  "game": "robotrek",
+  "strings": 1,
+  "total": 2073,
+  "credits": [
+    "Kassiven"
+  ]
+}

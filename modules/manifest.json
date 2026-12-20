@@ -5,6 +5,12 @@
         "Added: Debug Menu (optional)"
     ],
     "modules": [
+        { "name": "🌐 Language", "groups": [
+            { "name": "Text language", "options": [
+                { "name": "English", "module": null, "default": true },
+                { "name": "Smoke Test", "module": "lang-xx-smoke", "description": "Community translation (1 strings)." }
+            ] }
+        ] },
         { "name": "🛠 Debug", "groups": [
             { "name": "Debug Menu", "options": [
                 { "name": "Disable", "module": null, "default": true },
