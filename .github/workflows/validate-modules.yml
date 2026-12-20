@@ -1,0 +1,24 @@
+name: Validate modules
+
+on:
+  pull_request:
+    paths:
+      - 'modules/**'
+      - 'scripts/**'
+  push:
+    branches: [main]
+    paths:
+      - 'modules/**'
+      - 'scripts/**'
+
+jobs:
+  languages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      # Only needs node (type stripping); no dependencies are installed.
+      - name: Validate language modules
+        run: node scripts/validate-language.ts

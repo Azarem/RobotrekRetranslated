@@ -24,6 +24,6 @@
   "devDependencies": {
     "typescript": "^6.0.3",
     "@gaialabs/core": "1.0.9",
-    "@gaialabs/robotrek-baserom": "0.1.10"
+    "@gaialabs/robotrek-baserom": "0.1.11"
   }
 }

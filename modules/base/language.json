@@ -1,0 +1,11 @@
+{
+  "code": "gaialabs",
+  "name": "GaiaLabs Retranslation",
+  "nativeName": "English",
+  "game": "robotrek",
+  "strings": 133,
+  "total": 2358,
+  "credits": [
+    "RobotrekRetranslated"
+  ]
+}

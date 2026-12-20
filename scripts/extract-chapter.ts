@@ -32,6 +32,8 @@ function buildStringIndex(extractedDir: string): Map<string, StringHit> {
   const index = new Map<string, StringHit>();
 
   for (const file of walkAsmFiles(extractedDir)) {
+    // Compression dictionary: word fragments, not chapter text.
+    if (path.basename(file) === 'string_table_0FB654.asm') continue;
     const actor = path.basename(file, '.asm');
     const lines = readFileSync(file, 'utf8').split(/\r?\n/);
 

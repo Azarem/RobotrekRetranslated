@@ -230,6 +230,10 @@ function App() {
           Join the GaiaLabs Discord
         </a>
         <span className="discord-subtext">Bug reports · Feature requests · Translation feedback</span>
+        <span className="discord-subtext">
+          Want the game in another language, or a better wording?{' '}
+          <a href="https://translate.gaia.studio/g/robotrek" target="_blank" rel="noopener noreferrer">Help translate it</a>
+        </span>
       </footer>
     </>
   )
